@@ -1,2 +1,2 @@
 # kodi-youtube-privat
-Datenschutz](PRIVACY.md)
+[Datenschutz](PRIVACY.md)
